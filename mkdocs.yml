@@ -1,0 +1,65 @@
+site_name: Веб-программирование. Лабораторные работы.
+site_description: Документация к лабораторным работам по дисциплине «Веб-программирование» ИТМО 2025–2026
+
+extra_css:
+  - stylesheets/extra.css
+
+plugins:
+  - search
+  - glightbox
+
+theme:
+  name: material
+  language: ru
+  features:
+    - toc.follow
+    - content.code.copy
+    - content.code.annotate
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - def_list
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - admonition
+  - pymdownx.details
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Главная: index.md
+
+  - Сдача работ:
+      - Порядок сдачи: submission/index.md
+      - Документация и деплой: submission/mkdocs-deploy.md
+
+  - ЛР1. Сокеты:
+      - Задание: lab1/assignment.md
+      - Теория: lab1/theory.md
+      - Примеры реализации: lab1/practice1.md
+
+  - ЛР2. Django:
+      - Задание: lab2/assignment.md
+      - Практика 2.1: lab2/practice1.md
+      - Практика 2.2: lab2/practice2.md
+      - Практика 2.3: lab2/practice3.md
+
+  - ЛР3. Django REST Framework:
+      - Задание: lab3/assignment.md
+      - Практика 3.1: lab3/practice1.md
+      - Практика 3.2: lab3/practice2.md
+
+  - ЛР4. Vue.js:
+      - Задание: lab4/assignment.md
+      - Теория: lab4/theory.md
+      - Практика 4.1: lab4/practice1.md
+      - Практика 4.2: lab4/practice2.md
+      - Практика 4.3: lab4/practice3.md

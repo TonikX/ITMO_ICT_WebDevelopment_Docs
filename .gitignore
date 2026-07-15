@@ -1,0 +1,43 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+ENV/
+
+# ===== MkDocs =====
+site/
+
+# ===== IDE / OS =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# ===== Не относится напрямую к документации =====
+# Конфигурация и память Claude Code
+CLAUDE.md
+.claude/
+
+# Референсные/сторонние репозитории и материалы
+# (пути от корня, чтобы не задеть одноимённые папки внутри docs/, напр. docs/lab3/)
+/TonikX-ITMO_ICT_WebDevelopment_2025-2026/
+/web_development_book/
+/lab3/
+
+# Исходники в docx/pdf, ещё не перенесённые в docs/
+*.docx
+*.pdf
+
+# Черновые/временные файлы
+scratchpad_*.json
